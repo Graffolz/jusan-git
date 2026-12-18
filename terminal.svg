@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="144" viewBox="0 0 640 144" role="img" aria-labelledby="title">
+  <title id="title">Вывод идентификатора Stepik</title>
+  <rect x="1" y="1" width="638" height="142" rx="14" fill="#192431"/>
+  <g fill="#98aabd"><circle cx="23" cy="21" r="4"/><circle cx="38" cy="21" r="4"/><circle cx="53" cy="21" r="4"/></g>
+  <g font-family="Consolas,monospace" font-size="21">
+    <text x="23" y="71" fill="#e1eff8"><tspan fill="#7ee7af">$ </tspan>bash ./script.sh</text>
+    <text x="23" y="111" fill="#7ee7af">488510230</text>
+  </g>
+</svg>
